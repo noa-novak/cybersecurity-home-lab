@@ -117,20 +117,18 @@ Store the screenshots in:
   -----------------------------------------------------------------------------
   Filename                                  What it demonstrates
   ----------------------------------------- -----------------------------------
- ![GPO linked to lab.local](evidence/01-gpo-linked-to-domain.png)             `GPO-WorkStationSecurity` linked to
+../evidence/01-gpo-linked-to-domain.png.png            `GPO-WorkStationSecurity` linked to
                                             the `lab.local` domain root
-
-  `02-gpo-screen-saver-configuration.png`   The three configured screen saver
+../evidence/02-gpo-screen-saver-configuration.png  The three configured screen saver
                                             policy settings
-
-  `03-gpupdate-success.png`                 Successful Computer Policy and User
+../evidence/03-gpupdate-success.png              Successful Computer Policy and User
                                             Policy refresh under Sarah's
                                             session
 
-  `04-gpresult-applied-policy.png`          `GPO-WorkStationSecurity` listed as
+../evidence/03-gpupdate-computer-policy.png         `GPO-WorkStationSecurity` listed as
                                             an applied user GPO for Sarah
 
-  `05-windows-screen-lock-settings.png`     Client displays the 10-minute
+../evidence/04-gpresult-applied-policy.png    Client displays the 10-minute
                                             timeout and selected
                                             logon-screen-on-resume option
   -----------------------------------------------------------------------------
@@ -141,7 +139,7 @@ Planned additional evidence:
   Filename                    What it should          Status
                               demonstrate             
   --------------------------- ----------------------- -----------------------
-  `06-screen-lock-test.png`   Workstation locks after Not yet captured
+../evidence/05-windows-screen-lock-settings.png   Workstation locks after Not yet captured
                               the inactivity period   
                               and requires            
                               authentication to       
