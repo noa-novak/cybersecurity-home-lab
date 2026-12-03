@@ -117,7 +117,7 @@ Store the screenshots in:
   -----------------------------------------------------------------------------
   Filename                                  What it demonstrates
   ----------------------------------------- -----------------------------------
-  `01-gpo-linked-to-domain.png`             `GPO-WorkStationSecurity` linked to
+  `evidence/01-gpo-linked-to-domain.png`             `GPO-WorkStationSecurity` linked to
                                             the `lab.local` domain root
 
   `02-gpo-screen-saver-configuration.png`   The three configured screen saver
